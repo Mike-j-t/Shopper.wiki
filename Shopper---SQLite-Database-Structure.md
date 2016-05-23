@@ -13,7 +13,7 @@ There can be any number of **Rules**. However, a **Rule** can only be made for a
 
 ## Shopper's Tables and Columns
 
-### Shops
+### Shops Table
 
 | Column        | Type          | Description                                                                           |
 |---------------|---------------|---------------------------------------------------------------------------------------|
@@ -31,7 +31,7 @@ _Note **id** and **shopname** only required.
 **shopcity** and **shopstreet** are often displayed to allow stores in the same chain to be distinguished, so best given._
  
   
-### Aisles
+### Aisles Table
 
 | Column        | Type          | Description                                                                           |
 |---------------|---------------|---------------------------------------------------------------------------------------|
@@ -42,7 +42,7 @@ _Note **id** and **shopname** only required.
 
  _Note all fields required, **shopref** is critical for referential integrity. **aisleorder** will default to 100_
   
-### Products
+### Products Table
 
 | Column | Type | Description |
 |--------|------|-------------|
@@ -52,7 +52,7 @@ _Note **id** and **shopname** only required.
 | productuses | Integer | _Redundant_ |
 | product notes| Text | _Redundant_|
   
-### ProductUsage
+### ProductUsage Table
 
 | Column | Type | Description |
 |--------|------|-------------|
@@ -69,7 +69,7 @@ _Note that product, within the productusage table, refers to the unqiue product/
 That is a product (as per the product table) may be assigned to a number of aisles.
 Hence the rather limited columns in the product table but a relatively high number of columns in the productusage table._
 
-### Rules
+### Rules Table
 
 | Column | Type | Description |
 |--------|------|-------------|
@@ -87,7 +87,7 @@ Hence the rather limited columns in the product table but a relatively high numb
 | maxcost | Real | unused |
 | rulesnumbertoget | Integer | The quantity of products to purchase |
   
-### ShopList
+### ShopList Table
 
 | Column | Type | Description |
 |--------|------|-------------|
@@ -101,7 +101,7 @@ Hence the rather limited columns in the product table but a relatively high numb
 
 _Note An entry has three states incomplete, fully purchased (ie slnumbertoget is 0 )_
   
-### AppValues
+### AppValues Table
 
 | Column | Type | Description |
 |--------|------|-------------|
