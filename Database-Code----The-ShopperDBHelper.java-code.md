@@ -2,26 +2,23 @@
 
 All database related code is held in the one file **ShopperDBHelper.java**
 
-This file consists of two primary sections, the class definitions for DB objects and the primary **DBHelper** code.
+There are two primary sections, class definitions for DB objects and the primary **DBHelper** code.
 
-The class definitions define three classes that allow a pseudo DB structure to be built as objects namely **DBColumn**, **DBTAble** and **DBDatabase**. This structure is then used to build or amend the Database via methods that generate appropriate **SQL**.
+## An Overview of the Classes (DBColumn, DBTable and DBDatabase)
+
+The class definitions define three classes that allow a pseudo DB structure/schema to be built, namely **DBColumn**, **DBTAble** and **DBDatabase**. The schema is then used to build or amend the Database via methods that generate appropriate **SQL** after comparison with the existing database (_new database created = no existing tables so all tables defined in the pseudo schema are added (of course includes the columns)_). If columns or tables don't exist but others do then the non-existent tables/columns will be added. Note that only additions are made i.e. no attempts are made to delete apparently redundant tables or columns.
 
 ## Creating and Amending the Database Tables
 Note that the methodology used differs from the frequently used method of coding the table creation and amendment in the DBHelper's **onCreate** and **onUpgrade** methods. 
 
-
 ### Initial table creation via the DBHelper's onCreate method
-Method **onCreate** is still used to create the tables however methods **generateDBSchema(db)** and **actionDBBuildSQL(db)** are used to create the tables. Method **generateDBSchema(db)** creates the pseudo schema to ensure that it is usable. Method **actionDBBuildSQL(db)** actually builds the tables according to the pseudo schema.
+Method `onCreate` is still used to create the tables however methods `generateDBSchema` and `actionDBBuildSQL` are used to create the tables. Method `generateDBSchema` creates the pseudo schema to ensure that it is usable (via the `isDBDatabaseUsable` method). Method `actionDBBuildSQL` actually builds the tables according to the pseudo schema.
+_Note all methods mentioned are methods of the DBDatabase Class._
 
 ### Amendments via the introduced onExpand method
-Method **onUpgrade** and it's version management is not used, rather an added **onExpand** method is used. This being called whenever the app is started. The **onExpand** method replicates the **onCreate** generation of the pseudo schema and build, the build would typically do nothing as the SQL for the table creation includes `IF NOT EXISTS`. If a new table were added then it would be created (note that SQL is only built for new tables anyway, as the pseudo schema is compared against the current Database).
+Method `onUpgrade` and it's version management methodology is not used, rather the `onExpand` method (_added to the DBHelper_) is used; `onExpand` being called whenever the app is started. The `onExpand` method replicates the `onCreate` generation of the pseudo schema and build. The build would typically do nothing as the SQL for the table creation includes `IF NOT EXISTS`. If a new table were added then it would be created (note that SQL is only built for new tables anyway, as the pseudo schema is compared against the current Database).
 
-Methods of these objects then build the SQL for the creation and or update of the actual tables via the creation of a pseudo DB schema which is compared against
-what actually exists.  This comparison against what currently exists being undertaken at two points. In the mandatory DBHelper onCreate method and in
-an added method onUpgrade, invoked everytime the app is run. This bypasses the standard SQLite version control methodology used.
-Basically it caters for relatively simple database modifications.
-
-**Class DBColumn - Properties**
+### Class DBColumn - Properties
 
 | Property | Type | Use |
 |----------|------|-----|
@@ -33,26 +30,26 @@ Basically it caters for relatively simple database modifications.
 | order | Integer | unused at present but could facilitate ordering of columns accordingly |
 | problem\_msg| String | For holding error messages |
 
+### Class DBColumn - Constructors
 
+| Constructor | Notes |
+|---|---|
+| DBColumn() | Should not be used unless setting properties. _Use without setting properties would result in an unusable Database._ Message would be `WDBC0003 - Uninstantiated - Use at least setDBColumnType AND setDBColumnName methods. Caller=(DBColumn (Default))`|
+| DBColumn(String column_name) | Should not be used with caution as type is set to TEXT.|
+| DBColumn(String column_name, int sortorder) | Same as `DBColumn(String column_name)` above, as sort order is curently redundant. |
+| DBColumn(String column_name, String column_type, boolean primary_index, String default_value) | Recommended |
+| DBColumn(String column_name,String column_type, boolean primary_index, String  default_value, int sortorder) | Same as `DBColumn(String column_name, String column_type, boolean primary_index, String default_value)` but with superfluous sort order parameter. |
 
+### Class DBColumn - Setter methods
 
+| Method | Notes |
+|---|---|
+| setDBColumnName(String column_name) | Sets the name (column name). |
+| setDBColumnType(String column_type) | Sets the type (column type). |
+| setDefault_value(String default_value) | Sets the default\_value (column's default value) |
 
-This includes Classes :-
-DBColumn						A class used for the define of table columns; an instance cconsists of a single column :-
-									usable		- boolean flag indicating wheter or not this column is deemed usable
-									name 		- string, that contains the name of the column
-									type 		- string,(can be any of the types allowable by SQLite, however converted to stored type by simplifyColumnType(String type))
-									primary_index - (boolean, defaults to false, true if the column is a primary index or part of a primary index)
-									default_value - string, that is empty (not null) if no default value otherwise contains the default value for the column
-									order		- integer, the order of the column NOTE ordering isn't implemented
-									problem_msg - string, for messages regarding errors encountered
-									
-								5 constructors :-
-									DBColumn()
-									DBColumn(String column_name)
-									DBColumn(String column_name, int sortorder)
-									DBColumn(String column_name, String column_type, boolean primary_index, String default_value)
-									DBColumn(String column_name,String column_type, boolean primary_index, String  default_value, int sortorder)
+_**Note** Although all SQLite column types are accepted (an exception being BLOB's), they are converted to the basic/raw (affinities )types as per [Datatypes In SQLite Version 3 - 3.2. Affinity Name Examples](https://www.sqlite.org/datatype3.html). This is undertaken by method `simplifyColumnType`_
+
 									
 								3 Methods for setting properties :-
 									setDBColumnName(String column_name)
