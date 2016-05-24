@@ -50,39 +50,40 @@ Method `onUpgrade` and it's version management methodology is not used, rather t
 
 _**Note** Although all SQLite column types are accepted (an exception being BLOB's), they are converted to the basic/raw (affinities )types as per [Datatypes In SQLite Version 3 - 3.2. Affinity Name Examples](https://www.sqlite.org/datatype3.html). This is undertaken by method `simplifyColumnType`_
 
-									
-								3 Methods for setting properties :-
-									setDBColumnName(String column_name)
-									setDBColumnType(String column_type)
-									setDefault_value(String default_value)
-									
-								10 methods for retrieving properties :-
-									String getDBColumnName()
-									String getDBColumnType()
-									boolean getDBColumnIsUsable()
-									boolean isDBColumnUsable() NOTE same as getDBColumnIsUsable()
-									boolean getDBColumnIsPrimaryIndex()
-									String getDBColumnDefaultValue()
-									boolean isDBColumnPrimaryIndex() Note same as getDBColumnisPrimaryIndex()
-									String getDBColumnProblemMsg()
-									String getUnusableMsg() Note same as getDBColumnProblemMsg()
-									int getSortorder()
-									
-								2 internal methods used during construction
-									boolean checkDBColumnIsUsable(String caller) - Checks that column is usable and if not sets appropriate message(s)
-									String simplifyColumnType(String type) (converts valuetype to core type e.g. INT, BIG INT etc returns INTEGER)
-									
-		example usage for the columns in the Aisles table (note uses predefined varialbes e.g. AISLES_COLUMN_ID ):-
+### Class DBColumn - Getter Methods
 
-					// Aisles Table and columns
-					ArrayList<DBColumn> aislescolumns = new ArrayList<DBColumn>();					//arraylist to hold all columns for the aisles
-					aislescolumns.add(new DBColumn(AISLES_COLUMN_ID,"INTEGER",true,""));			// _id column, INTEGER type, is primary index column with no default value		
-					aislescolumns.add(new DBColumn(AISLES_COLUMN_NAME,"TEXT",false,""));			// name column, TEXT type, isn't primary, no default value
-					aislescolumns.add(new DBColumn(AISLES_COLUMN_ORDER,"INTEGER",false,"100"));		// order columh, INTEGER type, isn't PI, defaults to 100
-					aislescolumns.add(new DBColumn(AISLES_COLUMN_SHOP,"INTEGER",false,""));
-					// Followed by (see DBTable classs below)
-					DBTable aisles = new DBTable(AISLES_TABLE_NAME,aislescolumns);					// creates a DBTable instance called aisles which uses the ailses
-					AISLES_COLUMN_COUNT = aisles.numberOfColumnsInTable();							// sets variable to number of columns in the table
+| Method | Notes |
+|---|---|
+| String getDBColumnName() | returns the name (Column Name) |
+| String getDBColumnType() | returns the type (Column type) |
+| boolean getDBColumnIsUsable() | returns true is the column is usable |
+| boolean isDBColumnUsable() | alias/same as `getDBColumnIsUsable()` |
+| boolean getDBColumnIsPrimaryIndex() | returns true id the column is a Primary Index column |
+| boolean isDBColumnPrimaryIndex() | alias/same as `getDBColumnIsPrimaryIndex()` |
+| String getDBColumnDefaultValue() | returns the default value (empty string if none specified) |
+| String getDBColumnProblemMsg() | returns the message associated with the column not being usable. If usable empty string is returned. |
+| String getUnusableMsg() | alias/same as `getDBColumnProblemMsg()` |
+| int getSortorder() | returns the sortorder of the column |
+
+### Class DBColumn - miscellaneous methods
+
+| Method | Notes |
+|---|---|
+| boolean checkDBColumnIsUsable(String caller) | Checks that column is usable and if not sets appropriate message(s) for the insatnce. String Caller is included in the message. |
+| String simplifyColumnType(String type) | Converts SQLite TYPES to the type's underlying affinity as per [Datatypes In SQLite Version 3 - 3.2. Affinity Name Examples](https://www.sqlite.org/datatype3.html) e.g. INT, BIG INT etc returns INTEGER |								
+
+### Class DBColumn example usage
+
+_example usage for the columns in the Aisles table (note uses predefined variables e.g. AISLES_COLUMN_ID ):-_
+
+    // Aisles Table and columns
+    ArrayList<DBColumn> aislescolumns = new ArrayList<DBColumn>();					//arraylist to hold all columns for the aisles
+    aislescolumns.add(new DBColumn(AISLES_COLUMN_ID,"INTEGER",true,""));			// _id column, INTEGER type, is primary index column with no default value		
+    aislescolumns.add(new DBColumn(AISLES_COLUMN_NAME,"TEXT",false,""));			// name column, TEXT type, isn't primary, no default value
+    aislescolumns.add(new DBColumn(AISLES_COLUMN_ORDER,"INTEGER",false,"100"));		// order columh, INTEGER type, isn't PI, defaults to 100
+    aislescolumns.add(new DBColumn(AISLES_COLUMN_SHOP,"INTEGER",false,""));         // Followed by (see DBTable classs below)
+    DBTable aisles = new DBTable(AISLES_TABLE_NAME,aislescolumns);					// creates a DBTable instance called aisles which uses the ailses
+    AISLES_COLUMN_COUNT = aisles.numberOfColumnsInTable();							// sets variable to number of columns in the table
 					
 					
 DBTable							A class used for the definition of DB tables; and instance consists of the table name and an array of DBColumn instances
