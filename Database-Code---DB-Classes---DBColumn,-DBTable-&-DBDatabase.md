@@ -158,3 +158,5 @@ _example usage for the columns in the Aisles table (note uses predefined variabl
 | DBDatabase(String database_name) | Instantiate unusable instance (only database name set).   Problem message would be set to `WDBD0101 - Partially Instantiated - Use addDBTableToDBDatabase to add at least 1 Table or Use addDBTablesToDBDatabase to add at least 1 Table or Use addMultipleTablesToDBDatabase to add at least 1 Table` |
 | DBDatabase(String database_name, DBTable database_table) | Instantiate single table database. Usability would depend on underlying table which is checked via `checkDBDatabaseIsUsable`. |
 | DBDatabase(String database_name, ArrayList<DBTable> database_tables ||
+
+
