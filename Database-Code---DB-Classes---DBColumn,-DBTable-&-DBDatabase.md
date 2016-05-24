@@ -18,10 +18,14 @@ _Note all methods mentioned are methods of the DBDatabase Class._
 ### Amendments via the introduced onExpand method
 Method `onUpgrade` and it's version management methodology is not used, rather the `onExpand` method (_added to the DBHelper_) is used; `onExpand` being called whenever the app is started. The `onExpand` method replicates the `onCreate` generation of the pseudo schema and build. The build would typically do nothing as the SQL for the table creation includes `IF NOT EXISTS`. If a new table were added then it would be created (note that SQL is only built for new tables anyway, as the pseudo schema is compared against the current Database).
 
+***
+
+## Class DBColumn
+
 ### Class DBColumn - Properties
 
 | Property | Type | Use |
-|----------|------|-----|
+|:---------|:-----|:----|
 | usable| Boolean | Flag to indicate if the object is in a usable state |
 | name | String | Column name |
 | type | String | SQLite Type e.g. INT, REAL (note converted to TEXT, INTEGER, REAL or NUMERIC by the DBCOLumn\'s simplifyColumnType method)|
@@ -33,7 +37,7 @@ Method `onUpgrade` and it's version management methodology is not used, rather t
 ### Class DBColumn - Constructors
 
 | Constructor | Notes |
-|---|---|
+|:---|:---|
 | DBColumn() | Should not be used unless setting properties. _Use without setting properties would result in an unusable Database._ Message would be `WDBC0003 - Uninstantiated - Use at least setDBColumnType AND setDBColumnName methods. Caller=(DBColumn (Default))`|
 | DBColumn(String column_name) | Should not be used with caution as type is set to TEXT.|
 | DBColumn(String column_name, int sortorder) | Same as `DBColumn(String column_name)` above, as sort order is curently redundant. |
@@ -43,7 +47,7 @@ Method `onUpgrade` and it's version management methodology is not used, rather t
 ### Class DBColumn - Setter methods
 
 | Method | Notes |
-|---|---|
+|:---|:---|
 | setDBColumnName(String column_name) | Sets the name (column name). |
 | setDBColumnType(String column_type) | Sets the type (column type). |
 | setDefault_value(String default_value) | Sets the default\_value (column's default value) |
@@ -53,7 +57,7 @@ _**Note** Although all SQLite column types are accepted (an exception being BLOB
 ### Class DBColumn - Getter Methods
 
 | Method | Notes |
-|---|---|
+|:---|:---|
 | String getDBColumnName() | returns the name (Column Name) |
 | String getDBColumnType() | returns the type (Column type) |
 | boolean getDBColumnIsUsable() | returns true is the column is usable |
@@ -65,10 +69,10 @@ _**Note** Although all SQLite column types are accepted (an exception being BLOB
 | String getUnusableMsg() | alias/same as `getDBColumnProblemMsg()` |
 | int getSortorder() | returns the sortorder of the column |
 
-### Class DBColumn - miscellaneous methods
+### Class DBColumn - Miscellaneous methods
 
 | Method | Notes |
-|---|---|
+|:---|:---|
 | boolean checkDBColumnIsUsable(String caller) | Checks that column is usable and if not sets appropriate message(s) for the insatnce. String Caller is included in the message. |
 | String simplifyColumnType(String type) | Converts SQLite TYPES to the type's underlying affinity as per [Datatypes In SQLite Version 3 - 3.2. Affinity Name Examples](https://www.sqlite.org/datatype3.html) e.g. INT, BIG INT etc returns INTEGER |								
 
@@ -85,10 +89,12 @@ _example usage for the columns in the Aisles table (note uses predefined variabl
     DBTable aisles = new DBTable(AISLES_TABLE_NAME,aislescolumns);					// creates a DBTable instance called aisles which uses the ailses
     AISLES_COLUMN_COUNT = aisles.numberOfColumnsInTable();							// sets variable to number of columns in the table
 
+***
+## Class DBTable
 ### Class DBTable - Properties
 
 | Property | Type | Use |
-|----------|------|-----|
+|:---|:---|:---|
 | usable| Boolean | Flag to indicate if the object is in a usable state |
 | table\_name | String | The DB table name |
 | table_columns | DBColumn Arraylist| List columns as DBColumn objects |
@@ -97,8 +103,39 @@ _example usage for the columns in the Aisles table (note uses predefined variabl
 ### Class DBTable - Constructors
 
 | Constructor | Notes |
-|---|---|
-| DBTable() | Will instantiate unusable instance. Problem message would be set to `WDBT0004 - Uninstantiated - Use addDBColumnToDBTable to add at least 1 usable DBColumn or Use addDBColumnsToDBTable to add at least 1 usable DBColumn or Use AddMultipleColumnstoDBTable to add at least 1 usable DBColumn. Note any unusable DBcolumn will render table unusable. Also use setDBTableTableName to set the Table Name. Caller=DBTable (Default Constructor)` |
+|:---|:---|
+| DBTable() | Will instantiate unusable instance.  Problem message would be set to `WDBT0004 - Uninstantiated - Use addDBColumnToDBTable to add at least 1 usable DBColumn or Use addDBColumnsToDBTable to add at least 1 usable DBColumn or Use AddMultipleColumnstoDBTable to add at least 1 usable DBColumn. Note any unusable DBcolumn will render table unusable. Also use setDBTableTableName to set the Table Name. Caller=DBTable (Default Constructor)` |
 | DBTable(String table_name) | Will instantiate unusable instance. Problem Message would be set to `WDBT0005 - Partially Instantiated - Use addDBColumnToDBTable to add at least 1 usable DBColumns or Use addDBColumnsToDBTable to add at least 1 usable DBColumn or Use AddMultipleColumnstoDBTable to add at least 1 usable DBColumn. Note any unusable DBColumn will render table unusable. Caller=DBTable (Table Name only Constructor)`. Can also issue Message `WDTB0006 -  Invalid Table Name - Must be at least 1 character in length. Caller=(DBTable (table_name))`. This in addition to the `WDBT0005` Message.|
 | DBTable(String table_name, DBColumn table_column) | Only caters for 1 column. Problem Message will end with `DBTable (table_name, table_column (singular))`. See `checkDBTableIsUsable` for potential messages. |
 | DBTable(String table_name, ArrayList<DBColumn> table_columns) | Recommended Constructor. Problem Message will end with `DBTable Full Constructor`. See `checkDBTableIsUsable` for potential messages. |
+
+### Class DBTable - Setter Methods
+
+| Method | Notes |
+|:---|:---|
+| AddDBColumnToDBTable(DBColumn dbcolumn) | Sets table_columns to a single column instance. Limited use. |
+| AddDBColumnstoDBTable(ArrayList<DBColumn> dbcolumns)| Sets table_columns to an arraylist of DBColumn objects. |
+| AddMultipleColumnstoDBTable(ArrayList<DBColumn> dbcolumns)| alias/same as `AddDBColumnstoDBTable` |
+| setDBTableName(String table_name) | Sets the table_name |
+
+### Class DBTable - Getter Methods
+
+| Method | Notes |
+|:---|:---|
+| String getDBTableName() | Returns table_name as String. |
+| boolean isDBTableUsable() | Returns true if the DBTable is usable. False if not. _Note an unusable underlying volumn will render the table unusable._ |
+| int numberOfColumnsInTable() | Returns the number of columns in the table as an integer. |
+| ArrayList<DBColumn> getTableDBColumns() | Returns an arraylist of DBColumn objects according to the defined columns. |
+| String getDBTableProblemMsg() | Gets the Problem Message for the table, if any, else empty string. |
+| String getAllDBTableProblemMsgs() | Gets the table's Problem Message and any underlying Problem Messages for the underlying columns. |
+| boolean checkDBTableIsUsable(String caller) | Returns the usable state of the table, also checking the  underlying volumns via `anyEmptyDBColumnsInDBTable` _as below_ |
+| boolean anyEmptyDBColumnsInDBTable(String caller) | Returns false if there are no underlying table columns, or false if there are underlying columns and they are unusable. Else returns true. |
+
+### Class DBTable - Miscellaneous/Specialised Methods
+
+| Method | Notes |
+|:---|:---|
+| String getSQLCreateString(SQLiteDatabase db) | Returns the SQL to create the table. _Note SQL starts with `CREATE  TABLE IF NOT EXISTS`, so tables will only be created if they don't actually exist._ __Note! this method checks for the existence of the real DB table and returns empty string if it exists.__|
+| ArrayList<String> getSQLAlterToAddNewColumns(SQLiteDatabase db) | Returns the SQL to alter the table and add a column or coulmns if the real DB table exists. Returns an empty string if the table doesn't exist. Furthermore if a column already exists in the real DB, then the SQL for that column will not be generated and returned. |
+
+
