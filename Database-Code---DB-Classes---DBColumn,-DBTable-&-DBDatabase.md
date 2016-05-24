@@ -99,13 +99,6 @@ _example usage for the columns in the Aisles table (note uses predefined variabl
 | Constructor | Notes |
 |---|---|
 | DBTable() | Will instantiate unusable instance. Problem message would be set to `WDBT0004 - Uninstantiated - Use addDBColumnToDBTable to add at least 1 usable DBColumn or Use addDBColumnsToDBTable to add at least 1 usable DBColumn or Use AddMultipleColumnstoDBTable to add at least 1 usable DBColumn. Note any unusable DBcolumn will render table unusable. Also use setDBTableTableName to set the Table Name. Caller=DBTable (Default Constructor)` |
-| DBTable(String table_name) | Will instantiate unusable instance. Problem Message would be set to `WDBT0005 - Partially Instantiated - Use addDBColumnToDBTable to add at least 1 usable DBColumns or Use addDBColumnsToDBTable to add at least 1 usable DBColumn or Use AddMultipleColumnstoDBTable to add at least 1 usable DBColumn. Note any unusable DBColumn will render table unusable. Caller=DBTable (Table Name only Constructor)`. Can also issue Message `WDTB0006 -  Invalid Table Name - Must be at least 1 character in length. Caller=(DBTable (table_name))`. This in addition to the WDBT0005 Message.|
+| DBTable(String table_name) | Will instantiate unusable instance. Problem Message would be set to `WDBT0005 - Partially Instantiated - Use addDBColumnToDBTable to add at least 1 usable DBColumns or Use addDBColumnsToDBTable to add at least 1 usable DBColumn or Use AddMultipleColumnstoDBTable to add at least 1 usable DBColumn. Note any unusable DBColumn will render table unusable. Caller=DBTable (Table Name only Constructor)`. Can also issue Message `WDTB0006 -  Invalid Table Name - Must be at least 1 character in length. Caller=(DBTable (table_name))`. This in addition to the `WDBT0005` Message.|
 | DBTable(String table_name, DBColumn table_column) | Only caters for 1 column. Problem Message will end with `DBTable (table_name, table_column (singular))`. See `checkDBTableIsUsable` for potential messages. |
 | DBTable(String table_name, ArrayList<DBColumn> table_columns) | Recommended Constructor. Problem Message will end with `DBTable Full Constructor`. See `checkDBTableIsUsable` for potential messages. |
-
-
-
-					
-					
-DBTable							A class used for the definition of DB tables; and instance consists of the table name and an array of DBColumn instances
-DB
