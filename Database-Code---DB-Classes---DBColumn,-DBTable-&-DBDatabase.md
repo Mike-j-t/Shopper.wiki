@@ -139,3 +139,24 @@ _example usage for the columns in the Aisles table (note uses predefined variabl
 | ArrayList<String> getSQLAlterToAddNewColumns(SQLiteDatabase db) | Returns the SQL to alter the table and add a column or coulmns if the real DB table exists. Returns an empty string if the table doesn't exist. Furthermore if a column already exists in the real DB, then the SQL for that column will not be generated and returned. |
 
 
+***
+
+## Class DBDatabase
+### Class DBDatabase - Properties
+
+| Property | Type | Use |
+|:---|:---|:---|
+| usable | boolean| Flag to indicate if the object is in a usable state |
+| database_name | String | Name of the Database |
+| database_tables | DBTable type ArratList | The underlying tables of the database (and columns from the tables) |
+
+###Class DBDatabase - Constructors
+
+| Constructor | Notes |
+|:---|:---|
+| DBDatabase() | Will instantiate unusable instance.  Problem message would be set to `WDBD0100 - Uninstantiated - Use setDBDatabaseName to set the Database Name. Use addDBTableToDBDatabase to add at least 1 Table or Use addDBTablesToDBDatabase to add at least 1 Table or Use addMultipleTablesToDBDatabase to add at least 1 Table` |
+| DBDatabase(String database_name) | Instantiate unusable instance (only database name set).   Problem message would be set to `WDBD0101 - Partially Instantiated - Use addDBTableToDBDatabase to add at least 1 Table or Use addDBTablesToDBDatabase to add at least 1 Table or Use addMultipleTablesToDBDatabase to add at least 1 Table` |
+| DBDatabase(String database_name, DBTable database_table) | Instantiate single table database. Usability would depend on underlying table which is checked via `checkDBDatabaseIsUsable`. |
+| DBDatabase(String database_name, ArrayList<DBTable> database_tables ||
+
+
