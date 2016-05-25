@@ -227,8 +227,10 @@ _example usage for the columns in the Aisles table (note uses predefined variabl
 
         Log.i(Constants.LOG, "Shopper Database Tables created.");
     }
-*
-Note The initial part of the code checks that the Pseudo Schema is usable. The call to build the ArrayList SQLBuildStatements is for debugging purposes and is not necessary. So without error checking and debugging code the above could be :-*
+
+
+_Note! The initial part of the code checks that the Pseudo Schema is usable. The call to build the ArrayList SQLBuildStatements is for debugging purposes and is not necessary. So without error checking and debugging code the above could be :-_
+
 
     DBDatabase shopper = generateDBSchema(db);
     shopper.actionDBBuildSQL(db);
