@@ -40,7 +40,7 @@ The last button on the main display, which hasn't been mentioned as yet, is **RU
 
 # Getting Started #
 
-## Adding your first Store or subsequnt Stores ##
+## Getting Started - Adding your first Store or subsequnt Stores ##
 
 When you first run the App (*or after you decide to Delete the Data via Settings - Apps*) rather than being presented with the **Main Display** you will be presented with a the **Add Store(s)** display. The assumption being that you need at least 1 **Store** for **Shopper** to be of use. The display is as follows :-
 
@@ -67,3 +67,44 @@ Here's a screen shot of the **Add Store(s)** display with 3 **Stores** added;
 ![](http://i.imgur.com/0YAG7Y3.png)
 
 Once you are done **Adding Stores** click on the **Done** button you should be taken to the **Main Display** (note only at first as to add shops you first go through the **Shops Display**, so clicking **Done** then takes you back to the **Shops Display**). That's the first part of **Getting Started** done.
+
+## Getting Started - The Main Display ##
+
+If you followed **Getting Started - Adding your first Store or subsequnt Store** then you would now be at the **Main Display** (as per the screen shot below). This is the display that is shown when at least 1 **Store** exists and you start **Shopper**. However, please note that the options buttons shown depend upon what exists, according to the following table;
+
+| What exists in Shopper | The Option Buttons available | Reason |
+|:---|:---|:---|
+| No Data (no **Stores** or **Products**)| **STORES** **PRODUCTS** | You can do nothing other than add **Stores** and **Products** as **Aisles** require a **Store** and **TO GET** and **Rules** require **Products** to exist (be **Stocked**) into **Aisles**. Without **To Get**'s or **Rules** there can not be **Shopping List** entries.
+| Only **Stores** exist| **STORES** **AISLES** **PRODUCTS** | TO GET and Rules require Products to exist (be Stocked) into Aisles. Without To Get's or Rules there can not be Shopping List entries. (Note as adding a **Store** creates an **Aisle** once a **Store** exists so does an **Aisle**) |
+| Only **Stores** and **Aisles** exist| **STORES** **AISLES** **PRODUCTS**  | This is in fact the same as the previous line as a default **Aisle** is created when a **Store** is added. |
+| **Stores**, **Aisles** and **Products** exist | **STORES** **AISLES** **PRODUCTS** | Even though **Products** now exist, there are no **Procuts** stocked in the **Aisles** so "To Get's" cannot be done and Rules cannot be made. To progress at least 1 **Product** has to be placed (stocked) into an **Aisle** (*which by implication includes a **Store***) |
+| **Stocked Products** and thus **Stores**, **Aisles** and **Products**| **STORES** **AISLES** **PRODUCTS** **TO GET** **RULES** | All that's left is the **Shopping List** option, this requires there to be at least 1 entry made by **TO GET** or via a rule that has come into effect. Note that once a entry has been made, even if is marked off, the **Shopping List** option is available, and thus an empty **Shopping List** is permissable/viable. |
+| A shopping list entry via **TO GET** or **RULES** but only if the rule has been applied/actioned. |**STORES** **AISLES** **PRODUCTS** **TO GET** **SHOPPING** **RULES** | All options are shown.|
+
+The following is a partial screen shot that shows all of the **Main Display** option buttons;
+
+![All Option Buttons](http://i.imgur.com/haaePxM.png)
+
+Note, two additional buttons are available in "Developer Mode". These are **DATA** and **SCHEMA**. Data allows the actual data in the databases to be browsed, Schema displays the Database Schema. Developer mode is really an aid to developing **Shopper**, but the tools have been left in as they do no harm and could be useful in some circumstances. **Developer mode** can be selected by clicking on the standard Android options/settings, the column of three little dots on the top right, horizontally in line with **Shopper**. You then click on Settings. Two settings are available **Developer Mode** and **Disable Help Displays** (The latter hides all the green help displays). Note, if **Developer Mode** is turned on the **Main Display** includes a little more information below **Making Shopping A Little Easier**. Additionally log data will also be generated. As such you probably shouldn't keep **Developer Mode** on as it may use up valuable storgae space needlessly.
+
+## Back to the task of progressing ##
+
+At this stage, that is after adding a **Store** or **Stores**, the **Main Display** will appear as;
+
+![MainDisplay - Limited](http://i.imgur.com/W7imvPp.png)
+
+### A quick look at the Stores Option ###
+
+Click on the **Stores** button.
+
+When **Shopper** was first started, the main display quickly sent you directly to the **Add Store** display, bypassing the **Store List** which is now displayed. At first you may think that you've seen this when you added a shop. It is similar, except there is an **Add** button instead of the **Save** button and there are no input fields. What you may not have noticed is that the title inclues a few tips as does the green help text. 
+
+From this screen, the **Store List** you can;
+
+| What you can do| How|
+|:---|:---|
+| **Add** Stores| Click on the **Add** button.|
+| **Edit** a listed **Store**| Click on the **Store** and then select **Edit** (invokes the  familiar **Add Store** option but inputs the data about the selected **Store** for you allowing the **Store** to be **updated**). Note, after editing a **Store** bu clicking **Save** you will automatically return to the **Store List** |
+| **Stock** **Products**| Click on the **Store** and then select **Stock ...** (Note not always available, must be a product and an aisle in the store).|
+| **Delete** a **Store**| Long Click on the respective **Store** and then Confirm or Cancel|
+|Return to the **Main Display**| Click on **Done**|
