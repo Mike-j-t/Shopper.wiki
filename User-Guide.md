@@ -30,10 +30,40 @@ Here's some brief answers to questions that may arise from this very first scree
 
 ## Overview - Continued ##
 
-### Terminology Used and Why! ###
+### Terminology Used by **Shopper** ###
 
 In the above you may have noticed that the words **Store**, **Aisle** and **Product** appear frequently and are also bolded. That is because they are the core components of shopping. That is you couldn't shop if there were no stores to shop at. It would be useless going to a store that had no aisles (or areas) in which products were placed. As such **Stores**, **Aisles** and **Products** are core items for **Shopper**. Note that the terminology is pretty loose, that is **Stores** should be considered encompassing not only Stores, but Shops or any name/type of establishments from which you can purchase products. Likewise **Aisles** can represent any place within a store. A single word is used for simplicity.
 
 On the main menu and if there is at least 1 **Product in an Aisle** and thus at least 1 Store and at least 1 Product, the term **TO GET** is used for the button that simulates adding something to a shopping list. The term **Shopping List** should be self-explanatory. The used for putting a **Product** in an **Aisle** (noting that our Heinz Baked Beans could be sold at different Stores or even in different locations (Aisles) in the same Store) is **Stock**. However, there isn't actually a **STOCK** button. Stocking can be done from a **Store**, **Aisle** or **Product** (how will be shown later).
 
 The last button on the main display, which hasn't been mentioned as yet, is **RULES**. A **Rule** is a means to automatically, or semi-automatically add entries to the **Shopping List**. For example, if you buy the ubiquitous can of _Heinz Baked Beans_, every week, then you can make a rule that will add that to the **Shopping List**; again how will be explained later. Semi-automatic is a rule that Prompts (asks if you want to add the entry or skip it). 
+
+# Getting Started #
+
+## Adding your first Store or subsequnt Stores ##
+
+When you first run the App (*or after you decide to Delete the Data via Settings - Apps*) rather than being presented with the **Main Display** you will be presented with a the **Add Store(s)** display. The assumption being that you need at least 1 **Store** for **Shopper** to be of use. The display is as follows :-
+
+![Add Store Display](http://i.imgur.com/lshmr8R.png)
+
+As with most displays, there is a green **Help** section. You can turn these off via the settings from the Main Display by ticking **Disable Help Displays**. 
+
+| Item | Notes |
+|:---|:---|
+| **Store Name** | **Must** be provided in order to add a **Store**. Limited to 48 characters. It is suggested that you keep them short. | 
+| **Order** | Determines the order in which **Stores** are listed in the **Shopping List**. Lower numbers appear first. If not enetered then a default will be given. It is suggested that you leave gaps so you could add new **Stores** without having to re-order all. |
+| **Street** | The street in which the **Store** is located. It doesn't have to be a street. Used in displays to distinguish this **Store** from other **Stores** with the same name (e.g. Chains). It isn't required. |
+| **City** | The City/Town/Suburb, or equivalent, in which the **Store** is located. As for **Street** it is used to distinguish **Stores** with the same name. Likeiwsie it isn't required. Note, **City** is generally displayed before **Street** (generally because retail chains would only have 1 store per city/Town/Suburb.) |
+| ** State ** | The State/County etc, in which the **Store** is located.  This is displayed far less often than **Street** or **City**. Not required. |
+| **Phone** | Purely for convenience and rarely displayed. Not required. | 
+| **Notes** | Purely for convenience and rarely displayed. Not required. |
+
+When all the information has been input, clicking on **Save** will add the new **Store** and the input fields will be emptied, you can add more **Stores** id required. As new **Stores** are added they will be displayed below the input fields under the blue header entitled **Current Stores**. Underneath the title There are three rows with headings according to how the data for each **Store** will appear (So the first line of data per **Store** contains the **Store Name** with the **Order** at the right and so on). You can click on the headings to sort the list according to that heading. The order will be in ascending order. 
+
+At this stage you should go-ahead and add a **Store**, more if you wish. 
+
+Here's a screen shot of the **Add Store(s)** display with 3 **Stores** added;
+
+![](http://i.imgur.com/0YAG7Y3.png)
+
+Once you are done **Adding Stores** click on the **Done** button you should be taken to the **Main Display** (note only at first as to add shops you first go through the **Shops Display**, so clicking **Done** then takes you back to the **Shops Display**). That's the first part of **Getting Started** done.
