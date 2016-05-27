@@ -12,9 +12,8 @@ The screen shot below shows that **Heinz Baked Beans** are still to be purchased
 
 Here's some brief answers to questions that may arise from this very first screen shot from Shopper.
 
-|||
+| Question 	| Answer |
 |:---|:---|
-| Question | Answer |
 | What does the **DONE** button do? | The **DONE** button returns you to the preivous display (in this case back to the main display). *Note, the **DONE** button is used on many displays.* |
 | What does the **TIDY** button do? | The **TIDY** button clears **BOUGHT** itmes, so it tidies the **Shopping List**. *Note, it does also undertakes underlying database management functions.* |
 | What does the **BOUGHT** button do?| The **BOUGHT** button indicates that you have picked the **Product** and thus intend to purchase it. It's the equivalent of crossing the **Product** off on a physical shopping list. Note, it also updates the *Approximate Amount Spent* and the *Approximate Cost of Remaining Items*. |
@@ -99,12 +98,38 @@ Click on the **Stores** button.
 
 When **Shopper** was first started, the main display quickly sent you directly to the **Add Store** display, bypassing the **Store List** which is now displayed. At first you may think that you've seen this when you added a shop. It is similar, except there is an **Add** button instead of the **Save** button and there are no input fields. What you may not have noticed is that the title inclues a few tips as does the green help text. 
 
-From this screen, the **Store List** you can;
+From this display, the **Store List** you can;
 
 | What you can do| How|
 |:---|:---|
 | **Add** Stores| Click on the **Add** button.|
 | **Edit** a listed **Store**| Click on the **Store** and then select **Edit** (invokes the  familiar **Add Store** option but inputs the data about the selected **Store** for you allowing the **Store** to be **updated**). Note, after editing a **Store** bu clicking **Save** you will automatically return to the **Store List** |
+| **Stock** **Products**| Click on the **Store** and then select **Stock ...** (Note not always available, must be a product and an aisle in the store).|
+| **Delete** a **Store**| Long Click on the respective **Store** and then Confirm or Cancel|
+|Return to the **Main Display**| Click on **Done**|
+
+_Note, Clicking List Items in the **Add/Edit Display** has not been made available. This is due to the potential to cause system problems and also that it could easily be very confusing as each item selection would create another depth of displays._
+
+At this stage it is suggested that you experiment a little with adding and editing **Stores**. When you are comfortable you should return to the **Main Display**, ready for the next section on **Aisles**.
+
+## Aisles ##
+
+As yet, **Aisles** have not been discussed in a depth. **Aisles** are used to represent areas in **Stores** where **Products** are located. **Aisles** are also the second level of ordering the **Shopping List**. An **Aisle** is automatically added when a **Store** is added and is named **Default Aisle**. Although this could be usable it may well be preferable to change the name and perhaps the default order of an **Aisle**. To do so, click on the **Aisles** button from the **Main Display**. Here's something similar to what you would be presented with (the **Store Name** would likely be different);
+
+![Aisles](http://i.imgur.com/opkCn3j.png) 
+
+It follows the format of the **Store List**. However, the grey box, hasn't been seen as yet. This is officially called a _Spinner_. However, you may like to consider it as a _Dropdown Selector_. This allows you to select one of a number of possible items (**Stores** in this case) by clicking on the Spinner/Dropdown and then selecting (clicking) the appropriate item from the list. If the list of items is long then you can scroll the list by swiping the list. Here's an example of a list of **Stores**;
+
+![AisleListShopDropdown](http://i.imgur.com/mv8YjCD.png)
+
+If you select another **Store**, then the list of **Aisles** will be those from that **Store** and hence you can perform actions on the **Aisles** that belong to the selected **Store**.
+
+from this display, the **Aisle List**, you can;
+
+| What you can do| How|
+|:---|:---|
+| **Add Aisles** | Click on the **Add** button.|
+| **Edit** a listed **Aisle**| Click on the **Aisle** and then select **Edit** (invokes the  **Add Aisle** option but inputs the data about the selected **Aisle** for you allowing the **Aisle** to be **updated**). Note, after editing an **Aisle** by clicking **Save** you will automatically return to the **Aisle List** |
 | **Stock** **Products**| Click on the **Store** and then select **Stock ...** (Note not always available, must be a product and an aisle in the store).|
 | **Delete** a **Store**| Long Click on the respective **Store** and then Confirm or Cancel|
 |Return to the **Main Display**| Click on **Done**|
