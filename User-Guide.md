@@ -124,12 +124,59 @@ It follows the format of the **Store List**. However, the grey box, hasn't been 
 
 If you select another **Store**, then the list of **Aisles** will be those from that **Store** and hence you can perform actions on the **Aisles** that belong to the selected **Store**.
 
-from this display, the **Aisle List**, you can;
+From this display, the **Aisle List**, you can;
 
-| What you can do| How|
+| What you can do| How |
 |:---|:---|
 | **Add Aisles** | Click on the **Add** button.|
 | **Edit** a listed **Aisle**| Click on the **Aisle** and then select **Edit** (invokes the  **Add Aisle** option but inputs the data about the selected **Aisle** for you allowing the **Aisle** to be **updated**). Note, after editing an **Aisle** by clicking **Save** you will automatically return to the **Aisle List** |
-| **Stock** **Products**| Click on the **Store** and then select **Stock ...** (Note not always available, must be a product and an aisle in the store).|
-| **Delete** a **Store**| Long Click on the respective **Store** and then Confirm or Cancel|
+| **Stock** **Products**| Click on the **Aisle** and then select **Stock ...** (Note not always available, must be a product).|
+| **Delete** a **Aisle**| Long Click on the respective **Aisle** and then Confirm or Cancel. Note, the last remaining **Aisle** cannot be deleted. This is to ensure that the **Store** has at least 1 **Aisle**.|
 |Return to the **Main Display**| Click on **Done**|
+
+Adding or Editing an **Aisle** is very similar to Adding or Editing store; except that an **Aisle** only has a name and order.
+
+When you are comfortable with **Aisles** return to the **Main Display** and click on **Products**.
+
+## Products ##
+
+**Products** are very simple entities, they just have a name. The more complex aspects such as the cost and order of the **Product** is only apparent when a **Product** is assigned to an **Aisle** and therefore **Store** via the **Stock** option. However, the name need not be limited to just the name. You could for example call "*Heinz Baked Beans*", "*Heinz Baked Beans 420g Tin*". This would then allow this product to be displayed when typing "*tin*" in a search box (next paragraph introduces this), along with all other products that have "*tin*". The use of the weight could help differentiate like named **Products**; perhaps there is also "Heinz Baked Beans 630g Tin". In brief, creative naming could reap benefits. 
+
+Finally you get to being able to add the ubiquitous "Heinz Baked Beans". Unlike the other two lists, **Product List** includes an input field for a **Product**. This isn't for adding a **Product**, it's there to reduce the number of **Products** displayed, as it's quite likely that in little time "*Heinz*" products and other products will abound. As you enter data the list will reduce to only those **Products** that have the typed characters in the **Products** name. For example entering bak would leave "Heinz **Bak**ed Beans", H would also leave "**H**einz Baked Beans", typing G wouldn't as there is no G in "Heinz Baked Beans" (not that you'd use this when there is just one product). What you type does a case insensitive search. that is it doesn't matter whether a letter is upper or lower case.
+
+Here's the **Product List** display (*Note the Title is **Shopper - Add Product***);
+
+![ProductList Display](http://i.imgur.com/72JG9mV.png)
+
+From this display, the **Product List**, you can;
+
+| What you can do| How |
+|:---|:---|
+| **Add Products** | Click on the **Add** button.|
+| **Edit** a listed **Product**| Click on the **Product** and then select **Edit** (invokes the  **Add Product** option but inputs the data about the selected **Product** for you allowing the **Product** to be **updated**). Note, after editing an **Product** by clicking **Save** you will automatically return to the **Product List** |
+| **Stock** **Products**| Click on the **Aisle** and then select **Stock ...** (Note not always available, must be a product).|
+| **Delete** a **Aisle**| Long Click on the respective **Aisle** and then Confirm or Cancel. Note, the last remaining **Aisle** cannot be deleted. This is to ensure that the **Store** has at least 1 **Aisle**.|
+
+Here's the **Product Add** display;
+
+![ProductAddDisplay](http://i.imgur.com/pv38IUb.png)
+
+Here's the **Product Edit** display (*Note the Title is **Shopper - Edit Product***, and the Product Name is provided);
+
+![ProductEdit Display](http://i.imgur.com/DEGxP2o.png)
+
+Again, it is suggested that you add, edit and delete **Products** until you are comfortable and then continue ensuring that you at least 1 **Product**.
+
+|Return to the **Main Display**| Click on **Done**|
+
+## Placing Products into Store Aisles (aka using the **STOCK** option)##
+
+At this stage, if you have been following the guide, you should have at least 1 **Store**, at least 1 **Aisle** and at least 1 **Product**. If you don't then please add those that are missing.
+
+You should, at this stage, start at the **Main Display**, which should have just the three buttons **Stores**, **Aisles** and **Products**.
+
+### An Overview of Stocking ###
+
+Fist, there is no expectation that you are responsible for what products a store has. Stocking is rather building a representation of what is available from a **Store** and where in the **Store** you will find that **Product**. A such, stores are **Stocked** to enable you to put **Store** specific information about **Products** into the **Shopping List** repeatedly and with ease.
+
+Again that ubiquitous tin of "*Heinz Baked Beans*" will come into play. 
