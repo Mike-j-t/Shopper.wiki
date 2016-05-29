@@ -348,3 +348,14 @@ This is the name you wish to give to the **Rule**. It is mandatory. It does not 
 
 ### Prompt when adding rule to Shopping List? ###
 This toggle switch, set to No/Off by default can be changed to Yes/On, in which case the **Rule** will appear in a, to now unmentioned display. This display only appears when using the **Shopping List** option and if there any **Prompted Rules** and they are to be applied to the **Shopping List**.
+
+
+### ..... ###
+
+
+
+
+
+
+
+![PromptedRulesListDisplay](http://i.imgur.com/Gjs1WXw.png)
