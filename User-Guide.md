@@ -180,3 +180,58 @@ You should, at this stage, start at the **Main Display**, which should have just
 Fist, there is no expectation that you are responsible for what products a store has. Stocking is rather building a representation of what is available from a **Store** and where in the **Store** you will find that **Product**. A such, stores are **Stocked** to enable you to put **Store** specific information about **Products** into the **Shopping List** repeatedly and with ease.
 
 Again that ubiquitous tin of "*Heinz Baked Beans*" will come into play. 
+
+As using the **Stock** option is the pivotal moment, structure wise, that allows you to add items to the **Shopping** list via the **TO GET** option, this can be achieved, as you may recall, from **Stores**, **Aisles** and **Products**. 
+
+**Stocking** a **Product** is the action of placing a **Product** in an **Aisle** of a **Store**. As such, you need to select a combination of **Store**, **Aisle** and **Product** (listed in this order because that's order presented via the **Stock** option).
+
+Whichever option you chose to invoke the **Stock** option takes you to the same **Add Product to Store** display. However, the automatically selected items are based upon the option choses. That is, if you use;
+
+ * **Store** and clicking on a listed **Store** and selecting **Stock** from the dialog, sets the selected **Store**, the **Aisles** belonging to that **Store** will then be selectable (if changed then the **Ailses** belonging to the newly selected **Store** will be selectable). All **Products** are selectable.
+
+* **Aisles** and clicking on a listed **Aisle** and selecting **Stock** from the dialog, sets that **Aisle**, as well as the **Aisles** owning **Store**. The selectable **Aisles** will be the **Aisles** belonging to the **Store** (changing the **Store** will change the selectable **Aisles**). All products are selectable.
+
+* **Products** and clicking on a listed **Product** and selecting **Stock** from the dialog, sets the selected **Product** (another can be selected), the **Store** will be the first **Store** (according to when it was defined), the selectable **Aisles** will be those belonging to **Store**.
+
+Breifly, it doesn't really matter which route you use. Here's some screen shots, as per using the **Store** route;
+
+* The intermediate dialog (where you click on the **Stock** option);
+
+![StoreListDialog](http://i.imgur.com/fW3KRYe.png) 
+* (in this case click on **Stock Store - _storename_**) which results in the **Add Product to Store ** display;
+
+![AddProductToStoreDisplay](http://i.imgur.com/JVgukBJ.png)
+
+#### The Done button ####
+The **DONE** button will return you to the respective display from which the **Add product to Store** display was invoked (**Store List**, **Aisle List** or **Product List**).
+
+#### The Help Area ####
+The green **Help Area** provides a brief guide. This can be turned off, along with all other **Help Areas** by going to the **Main Display**, clicking on the column of three dots at the top right, clicking settings and ticking **Disable Help Displays**.
+
+#### The Product Input Field - Restricting selectable Products ####
+The **Product** input area allows the list of selectable **Products** to be restricted according to what is entered in the field (e.g. **bake** would only show **Products** that contained **bake** within their **Product name**). Note this may not be apparent until you select the **Product** dropdown. This feature exists for **Products** due to the likliehood that the number of **Products** would be substantially greater then the number of **Stores** or the number of **Aisles**.
+
+#### Store, Aisle and Product Selectors (dropdowns/spinners) ####
+There are 3 dropdowns for selecting the **Store**, **Aisle** (the selectable **Aisles** dependant upon the selected **Store**) and **Product** (the selectable **Products** depednant upon the **Product** input, nothing in the unput will allow any **Product** to be selected).
+
+#### The Price Input Field ####
+**Price** (how much the product costs) must be numeric and can have 1 decimal point (**.**). The input allowed from the keyboard should be restricted accordingly. If your input is invalid then a message will appear and the **Product** will not be added. **Price** is mandatory; if left blank and **Add** is clicked a message will appear and the **Product** will not be added.
+
+#### The Order Input Field ####
+This is similar to the Store and Aisle order. It must be numeric; input is restricted accordingly. Lower numbers appear first within the **Store** and then **Aisle** in the **Shopping List**.
+
+#### The ADD button ####
+This will attempt to **Add** the displayed **Product** to the displayed **Aisle** in the displayed **Store**. If the **Product** already exists that **Store/Aisle** combination then it will not be duplicated; a message indicating that the **Product** has not been added as it already exists in the **Aisle**. However, **Products** can be added to multiple **Aisles** within a **Store** and with different **Prices** and **Order**. A message will be displayed stating if the **Product** has been added successfully. 
+
+#### The List of Products Already in this Store/Aisle ####
+This list the **Products** that are already in the display ##Aisle## that belongs to the displayed **Store**. You can click on a **Product** in the list to **Edit** that **Product**. This allows you to change the **Price** and **Order**. You  can Long Click on a **Product** in the list to **Delete** that **Product**. Both have an intermediate dialog that allows you perform the function (**Edit** or **Delete** or to **Cancel** (return without editing or deleting accordingly)).
+*
+Note, for **Edit**, if **Developer mode** has been turned on, then the **Edit** display has a **More** button, which will allow addditional underlying fields to be edited (WARNING editing these fields could have undesirable consequences). If **More** is click the button is replaced by a **Less** button, which if clicked hides the additional fields and sets the button back to **More** (allowing toggling of the additional fields). *
+
+#### Editing a Stocked Product ####
+Currently, this has to be done as described above i.e. Selecting the **Add Product to Store** option. Selecting the respective **Store** and **Aisle** that contains the **Product** and then clicking on the **Product**.
+
+#### Deleting a Stocked Product ####
+ Currently, to delete a specific **Stocked Product** this has to be done as described above i.e. Selecting the **Add Product to Store** option. Selecting the respective **Store** and **Aisle** that contains the **Product** and then long clicking on the **Product**. However, deleting a **Store** or **Aisle** will all the underlying **Stocked Products**, but **NOT** the actual **Product**. Deleteing a **Product** via the **Product List** display will remove any **Stocked** occurences of that **Product**.
+
+It is suggested that you spend some time aquanting yourself with **Stocking Products** and editing them. When you are comfortable the please return to the **Main Display** and read on; ensuring that you have at least 1 **Stocked Product** (if the **TO GET** and **RULES** option aren't visible then you don't have any **Stocked Products**).
