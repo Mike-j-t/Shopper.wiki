@@ -235,3 +235,116 @@ Currently, this has to be done as described above i.e. Selecting the **Add Produ
  Currently, to delete a specific **Stocked Product** this has to be done as described above i.e. Selecting the **Add Product to Store** option. Selecting the respective **Store** and **Aisle** that contains the **Product** and then long clicking on the **Product**. However, deleting a **Store** or **Aisle** will all the underlying **Stocked Products**, but **NOT** the actual **Product**. Deleteing a **Product** via the **Product List** display will remove any **Stocked** occurences of that **Product**.
 
 It is suggested that you spend some time aquanting yourself with **Stocking Products** and editing them. When you are comfortable the please return to the **Main Display** and read on; ensuring that you have at least 1 **Stocked Product** (if the **TO GET** and **RULES** option aren't visible then you don't have any **Stocked Products**).
+
+## Adding Shopping List Entries - TO GET ##
+
+The **TO GET** option allows you to manually add entries to the Shopping List. The **TO GET** option is only visible if there are any **Products** that have been assigned to **Aisles** and therefore **Stores**. That is that the **Stock** option has successfully added a **Product** and has not been removed.
+
+Upon selecting the **TO GET** option from the **Main Display** you will be presented with the following (the list displayed will be dependant upon **Stocked products**);
+
+![TOGETDisplay](http://i.imgur.com/jiT13za.png) 
+
+### DONE Button ###
+Clicking the **DONE** button will return you to the **Main Display**
+
+### Help Area ###
+The **Help Area** displays a brief overview. All **Help Areas** can be turned off by clicking the column of 3 dots at the top right of the **Main Display**, clicking on **Settings** and then ticking **Disable Help Displays** (they can be turned back on by unticking **Disable Helpe Displays**).
+
+### Product Input Field ###
+Entering text into this field will restrict what **Stocked Products** are selectable. That is, the displayed/selectable **Stocked Products** are restricted to those that contain the typed text in the **Product's Name**. 
+
+### Store Input Field ###
+Entering text into this field will restrict what **Stocked Products** are selectable. That is, the displayed/selectable **Stocked Products** are restricted to those that are stocked in an **Aisle** that belongs to a **Store Name** that contains the typed text.
+
+Note, the **Product Input Field** and the **Store Input Field** work in conjunction with each other.
+
+### The List Heading ###
+This contains labels for the fields that are displayed for each item in the list. Clicking on a label will cause the list to be sorted according the label in ascending order. Seconadry/Tertiary sort fields are predefined. Complex sorting isn't considered necessary as the **Product** and **Store** fields allow the list to be restricted.
+
+### The List of Stocked Products - Actually Adding an Entry to the Shopping List ###
+The core objective of the **TO GET** option is to add a desired **Product** or **Products** to the **Shopping List**. This is accomplished simply by clicking on the **Product** from the list. If you wish to add a quantity of more than 1 of a **Product** you click on that **Product** according to the quantity required. A message will be displayed, for each click, saying that the **Product** has been added.
+
+It is suggested that you experiment with **TO GET** until you are comfortable (this would likely include adding more products, perhaps aisles and stores). *Note, using/making **Rules**, another means of adding **Shopping List** entries will follow the **Shopping** section.*
+
+## The SHOPPING Option ##
+This is what **Shopper** is about. Presenting you with a **Shopping List**. As this was actually covered at the start. You should return to the start of the **User Guide**, to recap.
+
+## The RULES Option ##
+Rules are another way of adding **Shopping List** entries. However, they would not typically be added immediately. Rather they are added, or prompted to be added, on a regular basis as defined by the **Rule**.
+
+A **Rule** consists of the following;
+
+| Item | Use |
+|:---|:---|
+| **Rule Name** | Used to help distinguish the rule from others (However rules can have the same name, although it is suggested that they don't) |
+| **Product**| The **Product/Store/Aisle** that the rule covers *(all are obtained by clicking on the first list)*; *(Note you can have numerous rules for the same Stocked Product)*.  |
+| **Start Date** | The **Date** that the **Stocked Product** will be applied to the **Shopping List** *(Note you input the date the first time, it is then automatically adjusted for the next date when the rule is applied and adds the **Shopping List** entry)*. |
+| **Frequancy** | A base frequency which can be any 1 of **Days, Weeks, Fortnights, Months, Quaters** or **Years**. This is used in conjuction with **Multiplier** to determine the overall frequency at which the **Rule** is applied.|
+| **Multiplier** | A numeric integer that is used to multiply the **Frequency** to determine the overall frequency at which the **Rule** is applied and thus that the respective **Shopping List** entry is added. |
+| **Qauntity** | The **Quantity**, a numeric integer, of the **Product** to be added to the **Shopping List** |
+
+### Some Frequency/ Multiplier Examples ###
+
+
+| Frequency | Multiplier | Overall Frequency |
+|:---|:---|:---|
+| DAYS | 1 |  Every Day |
+| DAYS | 7 |  Every 7 Days (same as WEEKS 1 ) |
+| WEEKS | 1 |  Every week |
+| WEEKS | 3 | Every 3 weeks | 
+| FORTNIGHTS | 1 | Every Fortnight (same as WEEKS 2 ) |
+| MONTHS | 1 | Every Month |
+ and so on.
+
+*Note, **MONTHS** may appear confusing if the **Start Date** day is greater then 28 (due to months not all having the same number of days). The action is goverened by JAVA's Calendar routines which would use the last day of the month, if the last day was exceeded i.e 31st would be come 30th for 30 day months and 28th for February in a non leap year and 29th in a leap year. It may be wise to avoid using MONTH with start dates greater than 28th.*
+
+Here's the **TO GET** display (with some predefined rules) ;
+
+![RulesListDisplay](http://i.imgur.com/AMit3rk.png)
+
+### DONE Button ###
+This will return you to the **Main Display**
+
+### Product and Store Input Fields ###
+Type in either to restrict the list of **Stocked Products** *(works in the same way as in the **TO GET** option)*.
+
+### Stocked Product List ###
+The list of **Stocked Products** that a **Rule** could be made for. You click on a **Stocked Product** to make a **Rule**.
+
+### Current Rules List ###
+This is a list of **Rules** that exist. However, they **Rules** are displayed as a sentence with pertinent values highlighted/coloured.
+
+For each **Rule** descibed, the first line has the **Product Name** followed by "Next Add" then the Date when the **Rule** will be applied. This is followed by "Prompt" the circle will have another filled circle inside if the **Rule** will **Prompt** before adding. The second line (which can flow into a third line), describes what the **Rule** does (get equates to add the item to the shopping list).
+
+### Adding A Rule ###
+To **Add** a **Rule**, click the respective **Product** from the **Stocked Products List** (The top list) (possibly using the Product and or Store Inputs to restrict the list). When adding the **Add/Edit Rule** disdplay will appear.
+
+### Editing a Rule ###
+To **Edit** a **Rule**, click the respective **Rule** from the **Current Rules List** (second/lower list). 
+*Note (**Product** and **Store** input fields do not restrict the Rules that appear in the ** Current Rules List** *(There are not likely to be anyway near as many rules as products)*.*
+
+### Deleting a Rule ###
+To **Delete** a **Rule**, long click the respective **Rules** from the **Current Rules List** (second/lower list).
+
+## The Add/Edit Rule Display ##
+This display is invoked either by clicking a **Stocked Product** entry in the **Stocked Products List** (first/uppper list) from the **RULES** option (to **Add** a **Rule**) or by clicking a current **Rule** entry in the **Current Rules List** from the **RULES** option (to **Edit** a **Rule**).
+
+Note that the **Prompt** has been set for **Product** **Kale**.
+
+![AddEditRuleDisplay](http://i.imgur.com/ghfoifB.png)
+
+### DONE Button ###
+Click to return to the **Rules** option.
+
+### SAVE Button ###
+Save the **Rule** being addded or edited.
+ *Note; **Rule Name** is mandatory; **Prompt** will be the state of the toggle switch; **Start Date** is mandatory and must be a **valid date** and be in the format **dd/mm/yyyy**; **Frequncy** can only be selected from the dropdown/spinnner; **Multiplier** id mandatory, 1 is set as a default, it must be a numeric integer; **Qauntity** is mandatory, 1 is set as a default, it must be a numeric integer.*
+
+### Product, Store and Aisle ###
+These are displayed but cannot be changed. They exist to act as a reminder.
+
+### Rule Name ###
+This is the name you wish to give to the **Rule**. It is mandatory. It does not have to be unqiue. Use of a **Rule** naming convention that suits may provide benefits.
+
+### Prompt when adding rule to Shopping List? ###
+This toggle switch, set to No/Off by default can be changed to Yes/On, in which case the **Rule** will appear in a, to now unmentioned display. This display only appears when using the **Shopping List** option and if there any **Prompted Rules** and they are to be applied to the **Shopping List**.
