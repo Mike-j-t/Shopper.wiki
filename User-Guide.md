@@ -349,13 +349,31 @@ This is the name you wish to give to the **Rule**. It is mandatory. It does not 
 ### Prompt when adding rule to Shopping List? ###
 This toggle switch, set to No/Off by default can be changed to Yes/On, in which case the **Rule** will appear in a, to now unmentioned display. This display only appears when using the **Shopping List** option and if there any **Prompted Rules** and they are to be applied to the **Shopping List**.
 
+### Start Date ###
+The **Start Date** is the **Date** when the rule will **first** be applied and thus the **Date** when the specified entry will be added to the **Shopping List**. If the date is in the past, when the **Shopping List** is viewed, subsequent entries may also be added as the underlying process is designed to catch-up. Note, this may cause a little confusion with **Prompted Rules** as **Adding or Skipping** a **Rule** removes that entry from the **Prompt List** but then adds the same rule, but with a different **Date**, to the **Prompt List**.
+
+The **Start Date** is initially set to the current date, when **Adding** a **Rule**. If **Editing** a **Rule**, (clicking on a rule in the **Current Rules List**) the **Start Date** is taken from the **Rule** being **Edited**. The **Date** can be input in two ways. 
+* The **Date** can be typed (the Data is initially set to the current date) or
+* The **Date Picker** can be invoked by clikcing on the **Start Date** after the **Start Date** has been selected (example screen shot below)
+![RulesDatePickerDisplay](http://i.imgur.com/k3y0gKK.png)
+
+ * Using the **Date Picker**
+   * The top section (blue background) displays the **Date** (Day of the Week at the top, followed by the Day of the Month (noticably larger), followed by the Month, followed by the Year)that would be used if **Ok** (in the lower section (white background with calendar like display)) is clicked. 
+   * You can scroll the lower section to select the **Date** from another **Month**.
+   * To select a different **Year**, click on the **Year** in the upper section. The **Year** will be highlighted (Day of Week, Day of Month and Month will be duller (not highlighted)). A list of years will replace the days of the months in the lower section. You can scroll through the list and select the approiate **Year**. Return to day/moth selection by clicking on the **Day of the Month**.
+
+### Frequency ###
+**Frequency** is selected by clicking on the dropdown/spinner. **Frequency**, is set to **Days** by default. Only the listed values can be selected (**DAYS**, **WEEKS**, **FORTNIGHTS**, **QUARTERS** & **YEARS**).
+
+### Multiplier ###
+**Multiplier** is used in conjunction with **Frequency** to derive the actual interval between the rule being applied to the **Shopping List**. That is, the **Frequency** is multiplied by the **Multiplier** and that period (*e.g. Frequeny WEEKS with Multiple 7 means that the rule will be applied every 7 weeks.*). **Multiplier** can be any value from 1-9999 (it is likely to be a pretty low number). if you enter and invalid number a message will be displayed (*0 is likely the only number that could be entered that is invalid*).
+
+### Quantity ###
+**Quantity** specifies the number of the **Product** to be purchased. **Quantity** can be any value from 1-9999 (it is likely to be a pretty low number). if you enter and invalid number a message will be displayed (*0 is likely the only number that could be entered that is invalid*).
+
+
 
 ### ..... ###
-
-
-
-
-
 
 
 ![PromptedRulesListDisplay](http://i.imgur.com/Gjs1WXw.png)
