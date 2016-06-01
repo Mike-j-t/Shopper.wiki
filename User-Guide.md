@@ -6,9 +6,9 @@ Shopper is a Android App, designed for use on 10" tablets, whose prime function 
 The **order** of the **Shopping List** is according to three levels, **Store**, **Aisle** and **Product**.
 As you shop you mark the **Products** that you have picked and are going to purchase and they, rather than being ticked off, appear markedly different. 
 
-The screen shot below shows that **Heinz Baked Beans** are still to be purchased, and that **Test** is marked as having been purchased by clicking on the **BOUGHT** button (*at least put into the shopping basket*)).
+The screen shot below shows that **Heinz Baked Beans** are still to be purchased, and that **Wall's Ice Cream** is marked (Text is white, so is barely visible) as having been purchased by clicking on the **BOUGHT** button (*at least put into the shopping basket*)). An entry is "Marked", *equivalent to "crossing off" on a paper list*, when the quantity reduces to 0 (i.e. the last one is **BOUGHT**)
 
-![Shoppin List Marked and Unmarked Items](http://i.imgur.com/wOSugSv.png)
+![Shopping List Marked and Unmarked Items](http://i.imgur.com/nLYq20m.png)
 
 Here's some brief answers to questions that may arise from this very first screen shot from Shopper.
 
@@ -17,13 +17,13 @@ Here's some brief answers to questions that may arise from this very first scree
 | What does the **DONE** button do? | The **DONE** button returns you to the preivous display (in this case back to the main display). *Note, the **DONE** button is used on many displays.* |
 | What does the **TIDY** button do? | The **TIDY** button clears **BOUGHT** itmes, so it tidies the **Shopping List**. *Note, it does also undertakes underlying database management functions.* |
 | What does the **BOUGHT** button do?| The **BOUGHT** button indicates that you have picked the **Product** and thus intend to purchase it. It's the equivalent of crossing the **Product** off on a physical shopping list. Note, it also updates the *Approximate Amount Spent* and the *Approximate Cost of Remaining Items*. |
-| What does the **REPLACE** button do?| The **REPLACE** button, has two functions depending on the whether a **Product** has been marked or not. If used against a marked **Product** then it unmarks it and sets the number of the **Product** to purchase to **1**. That is equivalent actually to replacing the **Product** in the **Store**. If it is used against an unmarked **Product**, then it increases the number to purchase (The first number after the **Product** in an entry. ).|
+| What does the **ADJUST** button do?| The **ADJUST** button opens a dialog that allows you to make adjustments. You can change the **Quantity**, the **Cost** or the **Product Name**.|
 | What does the **DELETE** button do?| The **DELETE** button deletes the respective entry from the **Shopping List**. This is irreversable and a record of the purchase is not kept, as opposed to **TIDY**, which keeps a record.|
 | Why is the **DELETE** button red?| Red is the colour used throught **Shopper** to warn you. So you are WARNED about using the **DELETE** button.|
-| Why is the word **Approximate Used**?| The intention of **Shopper** is to make the task of shopping easier rather than be an accounting type tool. Due, primarily due to the **Replace** and **Delete** button, determining accurate amounts would require signifacnt additonal processing, code and database changes. |
-| Why does the marked entry for **Test** not have a **Delete** button?| As **Test** has theorectically been **BOUGHT** and to maintain statistics **DELETE** has been disabled. **TIDY** when done, will effectively remove **Test** from the **Shopping List**. If you really want to **DELETE** then you can **REPLACE** and then **DELETE**. |
+| Why is the word **Approximate Used**?| The intention of **Shopper** is to make the task of shopping easier rather than be an accounting type tool. Due, primarily due to the **ADJUST** and **DELETE** button, determining accurate amounts would require signifacnt additonal processing, code and database changes. |
+| Why does the marked entry for **Test** not have a **Delete** button?| As **Test** has theorectically been **BOUGHT** and to maintain statistics **DELETE** has been disabled. **TIDY** when done, will effectively remove **Test** from the **Shopping List**. If you really want to **DELETE** then you can use **ADJUST**, increase the **Quantity**, and then **DELETE**. |
 | What are the numbers alongside a **Product**?| The first number is the **Number** to purchase. The second number, a monetary value, is the cost per **product**. The third number, also monetary, is the total cost of the number of **products**.|
-| The displays shows that you have purchased **Test** but the **Approximate Amount Spent** is **$0.00**| **Test** has a cost of **$0.00**.|
+| The displays shows that you have purchased **Test** but the **Approximate Amount Spent** is **$0.00**| **Test** has a cost of **$0.00**.* Note, **Test** is not shown. However, it is possible to have a **$0.00** cost. Doing so, would have no effect on either the **Approcimate Amount Apent** or **Approximate Cost of Remaining Items**  . *In the **Advanced Guide**, use is made of **$0** cost.* |
 |Why all the shades of Blue?| To distinguish different areas. e.g. if there were more Stores and Aisles then a header of mid blue would exist for each Store, likewise for multiple Aisles.  Indentation is also used. *Note, this is a rather simplistic **Shopping List***. |
 |I started **Shopper** but I can't find the **Shopping List**, where is it?| **Shopper** only shows button on the **Main Display** that are relevant to the data that exists. When you fist use **Shopper** there is not enough data for there to be a **Shopping List**. You need to follow the **Getting Started** section or **Add** 1 or more **Stores**, **Aisles** (*An aisle named Aisle Default is added when adding a Store*),  and **Products**; and then **Stock** the appropriate **Aisles** with **Products** and then use the **TO GET** and/or the **Rules** options to add to the **Shopping List** before you get the **Shopping** button, which displays the **Shopping List**.|  
 
@@ -267,7 +267,26 @@ The core objective of the **TO GET** option is to add a desired **Product** or *
 It is suggested that you experiment with **TO GET** until you are comfortable (this would likely include adding more products, perhaps aisles and stores). *Note, using/making **Rules**, another means of adding **Shopping List** entries will follow the **Shopping** section.*
 
 ## The SHOPPING Option ##
-This is what **Shopper** is about. Presenting you with a **Shopping List**. As this was actually covered at the start. You should return to the start of the **User Guide**, to recap.
+This is what **Shopper** is about. Presenting you with a **Shopping List**. As this was actually covered at the start. You should return to the start of the **User Guide**, to recap and then return here.
+
+To review, the **Shopping Option** disdplays the **Shopping List**. The **DONE** buttons returns to the **Main Display**. The **TIDY** button removes **Marked** entries (equivalent to crossed off on a paper shopping list). Each entry can have 2 or 3 buttons. The **BOUGHT** button reduces the **Quantity** by **1** (if 0 then), it also changes the **Approximate Amount Spent** and the **Approximate Cost of Remaining Items** accordingly. The **ADJUST** buttons causes a dialog display to appear, from which **Adjustments** to the entry can be made (as below). The **DELETE** button deletes the entry. It is **Red** as a warning, as this is irreversible.
+
+### The ADJUST Button ###
+The **ADJUST** button causes a dialog to be displayed. This allows various aspects of the respective **Entry** to be adjusted. The dialog appears as;
+
+![The Adjust Dialog](http://i.imgur.com/3x0qE4v.png) 
+
+Underneath the **Original Shopping-List Values** heading, the entry's original **Product Name**, **Quantity**, **Cost** and **Total Cost** are displayed; these are for reference. Underneath the **Actions** heading you there are **3** rows. 
+
+The first row is relevant to the **Quantity**, the **+1** button, when clicked will **increase** the **Quantity** by **1** (*to a maximum of 9999*), the **-1**, will **decrease** the **Quantity** by 1 (*to a minimum of 1*). The new value is displayed to the left of the label **New Quantity**. You can **Edit** the value directly (*Note, input is restricted to 0-9 keys*).
+
+The second row is relevant to the **Cost** of the **Product**. The **Cost** can be adjusted by entering a new amount (*Note, input is restricted to 0-9 and . keys*).
+
+The third row is relevant to the **Product Name**, this can be changed by **Editing** the name.
+
+**Note** changes are made are only applied by clicking the **SAVE** button. 
+The **RESTORE** button will restore the original values. 
+The **DONE** button will return to **Shopping**.* Note, if you have made changes then you **MUST** use the **SAVE** button before clicking on **DONE** to store those changes. *
 
 ## The RULES Option ##
 Rules are another way of adding **Shopping List** entries. However, they would not typically be added immediately. Rather they are added, or prompted to be added, on a regular basis as defined by the **Rule**.
