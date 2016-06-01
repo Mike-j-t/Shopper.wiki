@@ -392,7 +392,16 @@ The **Start Date** is initially set to the current date, when **Adding** a **Rul
 
 
 
-### ..... ###
+## Prompoted Rules and the Shopping Option ##
 
+If **Prompted Rules** are due when you select the **Shopping** option, the due **Prompted Rules** are displayed before the actual **Shopping List** is displayed. Each due entry will have **2** associateed buttons; **ADD** and **SKIP**. The **ADD** buttons adds the entry into the **Shopping List** and removes it from the list of **Prompted Rules**. The **SKIP** button skips adding the entry to the **Shopping List** but removes it from the list of **Prompted Rules**. 
 
-![PromptedRulesListDisplay](http://i.imgur.com/Gjs1WXw.png)
+When removing a **Prompted Rule** via either the **ADD** or **SKIP** buttons, the next occurence is determined. If that new occurence is due then it will appear in the list of **Prompted Rules**. Thus, it may appear that use **ADD** or **SKIP** may not reduce the list of **Prompted Rules**. However, if note is taken of the **Start Date**, then it will be seen that the list of **Prompted Rules** is changing.
+
+Here's an example of a list of **Prompted Rules**
+
+![PromptedRulesListDisplay](http://i.imgur.com/aE88riR.png)
+
+## The End of the User Guide ##
+You are now at the end of the **User Guide**. 
+You may wish to check other documentation. The **Advanced Guide** takes you though other uses and features that may be useful and or interesting.
