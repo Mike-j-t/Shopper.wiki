@@ -144,3 +144,9 @@ Here's a screen shot of the **Values** option;
 **Notes** is currently unused (it was going to the text displayed by settings describing the respective setting). 
 
 ## The SCHEMA Option ##
+
+The **SCHEMA** option displays the tables and the columns within the tables, and the column attributes as extracted from the database via a **SELECT** query to get all the tables from the **sqlite_master  table** and then a **PRAGMA table_info** query for each table. The displayed **ListView** is dynamically built. Rather than the table pseudo table/column names used in the previous section covering the **DATA** option, the names provided are accurate. An exception being that table names have been changed from lowecase to uppercase. 
+
+Here's a screen shot* (Note, the list is scrollable and thus will/may not show all information on the screen at once)*;
+
+![Schema](http://i.imgur.com/Hp2VQ1Z.png)
