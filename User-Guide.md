@@ -39,13 +39,37 @@ The last button on the main display, which hasn't been mentioned as yet, is **RU
 
 # Getting Started #
 
+When you first run **Shopper** you will be presented with the **Main Display**. This, at this stage, will appear as :-
+
+![Shopper User Guide - First Use](http://i.imgur.com/I4cUTsA.png)
+
+There are two buttons near the top of the display called **STORES** and **PRODUCTS**. Each allows you to go to a display that allows you to manage the respective items. 
+
+As you add data to **Shopper** the number of available buttons will increase, thus making visible other compnenets such as **AISLES**, **TO GET** (add to the shopping list), **SHOPPING** (the shopping list) and **RULES** (caters for automated or prompted addition to the shopping list e.g. you could set a rule to add bread to the shopping list).
+
+However, at this stage you can only either add a **Store** or a **Product**, you do so by clicking the respective button. *Without both at least one **Store** and at least one **Product**, **Shopper** has no real use.* 
+
+At the top right of the display there are 3 dots in a column. This can be clicked to access other functions (e.g. change some Settings). These functions will be covered later.
+
+
 ## Getting Started - Adding your first Store or subsequnt Stores ##
 
-When you first run the App (*or after you decide to Delete the Data via Settings - Apps*) rather than being presented with the **Main Display** you will be presented with a the **Add Store(s)** display. The assumption being that you need at least 1 **Store** for **Shopper** to be of use. The display is as follows :-
+From the **Main Display** click on **Stores**, the display is as follows :-
+
+![Stores - First Use](http://i.imgur.com/5DkV4Tu.png)
+
+You will notice two buttons **DONE** and **ADD**, some text in a green background (*will not appear if the **Disable Help Displays** has been set in **Settings***) and then a heading (blue bar with text in white, such as Current Stores), if Stores exists then these will appear below the heading.
+
+Clicking **Done** will return you to the **Main Display**.
+
+Clicking **ADD** allows you to add **Stores**.
+
+Click on **ADD**.
+
+The display will be as follows :-
 
 ![Add Store Display](http://i.imgur.com/lshmr8R.png)
 
-As with most displays, there is a green **Help** section. You can turn these off via the settings from the Main Display by ticking **Disable Help Displays**. 
 
 | Item | Notes |
 |:---|:---|
@@ -57,7 +81,9 @@ As with most displays, there is a green **Help** section. You can turn these off
 | **Phone** | Purely for convenience and rarely displayed. Not required. | 
 | **Notes** | Purely for convenience and rarely displayed. Not required. |
 
-When all the information has been input, clicking on **Save** will add the new **Store** and the input fields will be emptied, you can add more **Stores** id required. As new **Stores** are added they will be displayed below the input fields under the blue header entitled **Current Stores**. Underneath the title There are three rows with headings according to how the data for each **Store** will appear (So the first line of data per **Store** contains the **Store Name** with the **Order** at the right and so on). You can click on the headings to sort the list according to that heading. The order will be in ascending order. 
+When all the information has been input, clicking on **Save** will add the new **Store** and the input fields will be emptied, you can add more **Stores** if required. 
+
+As new **Stores** are added they will be displayed below the input fields under the blue header entitled **Current Stores**. Underneath the title There are three rows with headings according to how the data for each **Store** will appear (So the first line of data per **Store** contains the **Store Name** with the **Order** at the right and so on). You can click on the headings to sort the list according to that heading. The order will be in ascending order. 
 
 At this stage you should go-ahead and add a **Store**, more if you wish. 
 
@@ -67,7 +93,7 @@ Here's a screen shot of the **Add Store(s)** display with 3 **Stores** added;
 
 Once you are done **Adding Stores** click on the **Done** button you should be taken to the **Main Display** (note only at first as to add shops you first go through the **Shops Display**, so clicking **Done** then takes you back to the **Shops Display**). That's the first part of **Getting Started** done.
 
-## Getting Started - The Main Display ##
+## Getting Started - The Main Display - revisited##
 
 If you followed **Getting Started - Adding your first Store or subsequnt Store** then you would now be at the **Main Display** (as per the screen shot below). This is the display that is shown when at least 1 **Store** exists and you start **Shopper**. However, please note that the options buttons shown depend upon what exists, according to the following table;
 
@@ -96,7 +122,7 @@ At this stage, that is after adding a **Store** or **Stores**, the **Main Displa
 
 Click on the **Stores** button.
 
-When **Shopper** was first started, the main display quickly sent you directly to the **Add Store** display, bypassing the **Store List** which is now displayed. At first you may think that you've seen this when you added a shop. It is similar, except there is an **Add** button instead of the **Save** button and there are no input fields. What you may not have noticed is that the title inclues a few tips as does the green help text. 
+At first you may think that you've seen this when you added a shop. It is similar, except there is an **Add** button instead of the **Save** button and there are no input fields. What you may not have noticed is that the title inclues a few tips as does the green help text. 
 
 From this display, the **Store List** you can;
 
@@ -257,7 +283,8 @@ Entering text into this field will restrict what **Stocked Products** are select
 Entering text into this field will restrict what **Stocked Products** are selectable. That is, the displayed/selectable **Stocked Products** are restricted to those that are stocked in an **Aisle** that belongs to a **Store Name** that contains the typed text.
 
 Note, the **Product Input Field** and the **Store Input Field** work in conjunction with each other.
-
+Note, the **_** is a wild character (it can represent anycharacter) e.g. *b**_**d, would locate bad, bed, bid, bud or even bzd* etc. Additonally, **%** is a wildcard, that is it represents any number of characters. e.g. b**%**d would locate bad, bed etc but also bard, bend, bind or even bamboozled.
+Note, inputs for selection have been changed to have a purple surround to distinguish them from data input fields.
 ### The List Heading ###
 This contains labels for the fields that are displayed for each item in the list. Clicking on a label will cause the list to be sorted according the label in ascending order. Seconadry/Tertiary sort fields are predefined. Complex sorting isn't considered necessary as the **Product** and **Store** fields allow the list to be restricted.
 
@@ -326,6 +353,10 @@ This will return you to the **Main Display**
 
 ### Product and Store Input Fields ###
 Type in either to restrict the list of **Stocked Products** *(works in the same way as in the **TO GET** option)*.
+
+Note, the **Product Input Field** and the **Store Input Field** work in conjunction with each other.
+Note, the **_** is a wild character (it can represent anycharacter) e.g. *b**_**d, would locate bad, bed, bid, bud or even bzd* etc. Additonally, **%** is a wildcard, that is it represents any number of characters. e.g. b**%**d would locate bad, bed etc but also bard, bend, bind or even bamboozled.
+Note, inputs for selection have been changed to have a purple surround to distinguish them from data input fields.
 
 ### Stocked Product List ###
 The list of **Stocked Products** that a **Rule** could be made for. You click on a **Stocked Product** to make a **Rule**.
@@ -401,6 +432,117 @@ When removing a **Prompted Rule** via either the **ADD** or **SKIP** buttons, th
 Here's an example of a list of **Prompted Rules**
 
 ![PromptedRulesListDisplay](http://i.imgur.com/aE88riR.png)
+
+## Rule Suggestion ##
+
+**Shopper** inlcudes a feature, enabled by default, that will regularily provide a list of suggested rules based upon what you have purchased. 
+
+This feature will only consider suggesting rules for a product that has been a '*purchasable product*' for at least 90 days. So, until you have been using **Shopper** for at least 90 days, then this feature will barely be noticeable. However, an underlying check is made  whenever you start **Shopper** (or if you return to the **Main Display** using the action bar arrow). Additionally, you can manually initiate **Rule Suggestion** from the **Main Display** by clicking the **Menu** (column of 3 dots on the top right, or, if the device has it, the **Menu** button).
+
+Note! a '*purchasable product*' is one that has been assigned to an aisle via a **Stock** option.
+
+There are various rules that restrict what '*purchasable products*' can be suggested as follows :-
+
+The '*purchasable product*' must have been purchased after the product was assigned to the aisle (note! if a product is assigned to multiple aisles then each assignement is a unique '*purchasable product*').
+A rule must not already exist for the '*purchasable product*'.
+The '*purchasable product*' must not have had the Disabled flag set via the **Rule Suggestion List** (this will become apparent subsequently).
+
+Regular **Rule Suggestion**, by default will be triggered on a 30 day cycle. This frequency can be altered via **Settings**. However, if there are no rules to be suggested, then this triggering will barely be noticeable (a Toast  will be issued reporting that the Number of Rule Suggestions is 0). Otherwsie, if there are suggestions, the the **Rule Suggestion List** will be displayed.
+
+Manual **Rule Suggestion** (*selecting **Rule Suggestions** from the menu on the main display*), if triggered, will display a dialog reporting that there are no suggestions, if there are none to suggest. Otherwise, the **Rule Suggestion List** will be displayed. 
+Note! The **Rule Suggestion** option will only appear as an option it there are potential Suggestions.
+
+## The Rule Suggestion List ##
+
+If there are rules to suggest (see above for the two ways that rules can be suggested) then the following will be displayed :-
+
+![Rule Suggestion List](http://i.imgur.com/uJlEsUV.png)
+
+The **DONE** button returns to the **Main Display**
+
+The **Rule Suggestion List** lists the product, the Store, the aisle and the proposed suggested rule as a sentence. Note that the suggested frequecy is always based upon days.
+
+The **Add** button will result in the **Rule Add** display being shown with the all the details, except the **Rule Name**, completed. You make any adjustments accordingly and then click on **SAVE** to save the rule or alternately click on **DONE** to return to the **Rule Suggestion List**. If you click on **SAVE**, then unlike when normally adding rules, which allows you to add another rule, you return to the **Rule Suggestion List**. If the suggested rule was saved then that suggestion will no longer appear in the **Rule Suggestion List**, otherwise the suggested rule will remain.
+
+The **SKIP** button allows you to skip adding the rule and results in the suggested rule being removed, temporarily, from the **Rule Suggestion List**.
+
+The **DISABLE** button will permenantly(*see Note below*) flag that '*purchasable product*' as not being a candidate for suggestion. Hence why the button is coloured as important (red background rather than blue). The suggestion will also be removed from the **Rule Suggestion List**.
+**Note!**A menu option, accessible from the **Main Display** allows re-enablement of disabled suggestions.
+
+## Rule Suggestion Settings ##
+
+There are three **settings** that affect **Rule Suggestion**. These can be adjusted by selecting the menu and then selecting the **Settings** option.
+
+**Allow Rule Suggestions** if unchecked (not ticked) will disable rule suggestions being made.
+
+**Rule Suggestion Frequency** allows the frequency at which regular rule suggestion can display the **Rule Suggestion List**. The deafault is **30** days. Only an amount in days can be specified.
+
+**Next Rule Suggest from When Done** allows a sublte change to the frequency of rule suggestion.
+
+If checked then the 30 days (*if the rule suggestion frequency is 30*) will be from when the **Rule Suggestion List** was actioned. If unchecked then the 30 days will be from when the **Rule Suggestion List** would have been available.
+
+For example, if it has been 40 days since shopper was used and the **Next Rule Suggest from When Done** is checked. Then it will be 30 days when the next suggestions are made. However, if **Next Rule Suggest from When Done** is unchecked then it will be 20 days when the next suggestions are made. That is the cycle will be strictly adhered to, this could potentially be annoying especially if the frequency were reduced. For example, if the frequency were 10 days, then after 40 days of not using Shopper, there would be 4 invocations of Rule suggestion (if all are either diabled or saved then it would barely be noticable but if rules were skipped, then they would appear again 4 times). Hence why the default to not strictly adhere to the frequency.
+
+##Review Disabled Suggestions##
+This is an option, available only if there are disabled suggestions from the **Menu**. If selected then a list of disabled suggestions is displayed. The display is similar to the **Rule Suggestion List** except that there is a sinlge **ENABLE** button and that the suggestion text does not appear.
+
+Clicking **DONE** returns to the **Main Display**.
+
+Clicking **ENABLE** sets the '*purchasble product*' to be a candidate for **Rule Suggestion**. The item will then not be displayed in the list 
+## Data Handling ##
+
+The **Menu**, in addition to having **Settings** and **Rule Suggestions** has and option **Data Handling**, this allows data to be backed up, restored and exported. The display is :-
+
+![Shopper - Data Handling](http://i.imgur.com/CN8aRfK.png)
+
+The **DONE** button will return to the **Main Display**.
+
+**File naming**
+All files managed by **Data Handling** consist of 4 parts. 
+
+The first part being the path of directories to the actual file. The last directory in the path being **ShopperBackups** as coded into **Shopper** (this will be created if it doesn't exist). The path prior to this directory is that as is defined within Android as the **Downloads** directory in **External Public Storage**. This is device dependant and on some devices may require an SD Card. This part is displayed at the top of the display underneath the **DONE** button, with the label **Backup Directory**.
+
+The second part is what has been termed as the **Base FileName**. This can be changed, but by default is is **Shopper** fowllowed by a type; **DB** for a copy of the database, **SQL** for an SQL based backup. The **Base FileName** is used to find files that already exist and may be candidates for the restoring data. It is suggested that the defaults be left as they are.
+
+The third part, or the middle portion, is the part of the filename that makes it unqiue within it's type (DB or SQL). By default this is the Date/Time. **Date/Time part** can be used to adjust this part. Again it is suggested that defaults be used, *use of the **Reset** button, to reset/refresh the Date/Time included*.
+
+The fourth/last part is the file extension. By convention this should be a period followed by normally 3 characters. Again defaults are provided and it is suggested that these be used.
+
+In general it is recommended to use default file names as these affect both the files that are created and the files are visible to the restores.
+
+**Backup Directory:** displays where the data will be backed up. This is device dependant but is basically external storage, even though this could be held in internal storage. However, it is a location that should be realtively easy to access rather being hidden, requireing that a device be ''rooted' and so on. More on this later.
+
+**Date/Time part:** specifies the middle portion of file names of files that are created. It is be default the current date and time in YYYYMMDDHHMM format (Year as 4 numbers (e.g. 2016), Month as two numbers (e.g. March is 03, the third month), Day of the Month as a number (01-31), Hours in 24-hour format and Minutes (00-59). Although not recommended this can be altered as desired. The **Reset** button will reset the field, in the default format, to the current Date/Time.
+
+**DB Backup** will create an exact copy of the **Shopper** database file as the file that appears to the right of **Full FileName:** (this being created in the path as specified by **Backup Directory**). This is the recomended method of backing up the **Shopper** database for a subsequent restore.
+
+**DB Restore** allows the **Shopper** database to be restored using a backup that was made using the **DB Backup** option. The file can be selected from the drop down list that has **Restore File** to the left of the **DB Restore** button. The latest file should be selected by default. What files are listed is dependant upon the **Base FileName** and/or the **File Extension**, so changing either can affect what files are available. By default for a file to appear in the list it must contain the **Base FileName** **AND** end with the **File Extension**. However, in settings (accessed from the **Main Display**) there is a setting called **Strict Backup Mode**, unchecking this changes what files can appear in the list, files listed can either contain **Base FileName** and/or end with **File Extension** thus potentially allowing more files to be list. 
+
+**WARNING** if the file is not of the correct type then unexpected results can occur as the database file may be completely wrong in which case the App may crash. The resolution is to **restore** from the **correct type of backup**, to then **stop** and **restart** **Shopper** after the restore is complete. An alternative method that does away with the need for a restart after the restore, would be to go into the device settings (not settings in shopper), select **Apps**, then **Shopper** and then **Delete** the Data. However, this latter method will result in settings being reverted to thier defaults.
+
+The reason behind the need to restart is that running with a corrupted file and then restoring does not in itself reset what SQLite considers to be the database that it is working with.
+
+**Note!** if there are no files to restore from then this button and the associated dropdown selector do not appear.
+
+
+**SQL Backup** will create a file that contains the SQL to create the tables and to then populate them with data. Note! This is not the recommended means to backup/restore **Shopper**, rather it has been provided as an alternative that may provided an acceptable restoration and as a means of exporting the **Shopper** data to other database systems e.g. MySQL. It should also be noted that some shortcuts have been taken and that data may not be exactly as it was. For example apostrophes (**'**) are changed to **#@APOST@#** and double quotes (**"**) are changed to **#@QUOTE@#**. This option is also significantly and noticeably slower that the **DB Backup** option.
+
+**SQL Restore** allows the **Shopper** database to be restored using a backup that was made using the **SQL Backup** option. See the notes above in **SQL Backup**. This option does not revert apostrophes and double quotes from **#@APOST@#** or **#@QUOTE@#**. The restore file is selected from the drop down list that has **Restore File** to the left of the **SQL Restore** button. The latest file should be selected by default. **Note!** if there are no files to restore from then this button and the associated dropdown selector do not appear.
+
+## Other uses of Backup Files ##
+
+As the backup files should be stored in a location that should be accessible, the files can be copied elsewhere. There are situations where they can then be used outside of the actual **Shopper** App that created them. The could for instance be used as a means of populating **Shopper** on another device or as previously mentioned an SQL backup file could be used to populate another database, such as MySQL.
+A **DB Backup** as is can in some situations be used by another SQLite. 
+
+For example some browsers come with an SQLite plugin, Chrome and Firefox on a Windows PC have such plugin's. A DB backup has been utilised in developing **Shopper** to create copies of the databses on both browsers. It is literally simply a matter of copying the file onto the PC and then connecting to the file (this really means to open them). Connecting, by default, expetcs a .sqlite extension, the backups have .bkp. You can rename the files to change the extension or you could change the filter to 'ALL Files'. Conversely, it is possible to copy a file from SQLite to **Shopper**. However, the requirements for **Shopper** are more demanding. Shopper expects certain tables to exist and that the tables contain certain columns and that columns contain certain data.
+
+**Note!** It is beyond the scope of this guide to detail the many ways, some device dependant of accessing the backup files.
+
+*While devloping **Shopper** access to the files, for some devices was via the Development utility **Android Studio**, Airdroid was also used for other devices.
+
+On some devices a File Explorer App(there are many out there) could be used to copy/move the backups to an SD card*
+
+It is strongly suggested that you manage the backyp files to free space, currently there is no feature in **Shopper** to faciltate such management.
 
 ## The End of the User Guide ##
 You are now at the end of the **User Guide**. 
