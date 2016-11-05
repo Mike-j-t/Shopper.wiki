@@ -1,7 +1,4 @@
-# Shopper
-Android Shopping list App
-Written using Android Studio
-Utilises SQLite.
+# Shopper - The Android Shopping List App
 
 ##Features
 **Ordered shopping list** ordered according to Shop, Aisle and Product.
